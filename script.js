@@ -46,9 +46,9 @@ let replaceAll = message.replaceAll("bad", "good");
 console.log("Original: " + message);
 console.log("Replace: " + replaceOne);
 console.log("Replace All: " + replaceAll);
-Mini-Assignment A: Text & Name Formatter
+// Mini-Assignment A: Text & Name Formatter
 
-javascript
+// javascript
 
 // TEXT & NAME FORMATTER
 let userName = prompt("Enter your full name:");
@@ -71,7 +71,7 @@ if (userName.toLowerCase().includes(forbiddenWord)) {
 }
 console.log("Clean Name: " + userName);
 alert("Your Formatted Name: " + userName);
-Part 2: Numbers, Math & Randomness (Chapters 26–30) 
+// Part 2: Numbers, Math & Randomness (Chapters 26–30) 
 // TASK 26: Rounding Numbers
 let numbers = [4.6, 4.2, -2.5];
 
@@ -126,9 +126,9 @@ let finalBill = bill.toFixed(2);
 console.log("Original Bill: " + bill);
 console.log("Final Bill: " + finalBill);
 console.log("Type: " + typeof finalBill);
-Mini-Assignment B: Billing & Lucky Draw Helper
+// Mini-Assignment B: Billing & Lucky Draw Helper
 
-javascript
+// javascript
 // BILLING & LUCKY DRAW HELPER
 
 let itemPrice = prompt("Enter item price:");
@@ -181,9 +181,9 @@ if (
         "Lucky Coupon: " + luckyCoupon
     );
 }
-Part 3: Dates & Times (Chapters 31–34)
+// Part 3: Dates & Times (Chapters 31–34)
 
-javascript
+// javascript
 // TASK 31: Getting Current Date and Time
 let currentDate = new Date();
 
@@ -235,9 +235,9 @@ myDate.setMonth(5);
 myDate.setDate(15);
 
 console.log("Updated Date: " + myDate);
-Mini-Assignment C: Event Reminder Date Builder
+// Mini-Assignment C: Event Reminder Date Builder
 
-javascript
+// javascript
 // EVENT REMINDER DATE BUILDER
 let eventMonth = Number(prompt("Enter event month (1-12):"));
 let eventDay = Number(prompt("Enter event day (1-31):"));
@@ -291,9 +291,9 @@ if (
         alert("Event Date: " + summary);
     }
 }
-Part 4: Functions & Switch Statements (Chapters 35–40)
+// Part 4: Functions & Switch Statements (Chapters 35–40)
 
-javascript
+// javascript
 // TASK 35: Basic Function
 function greetStudent() {
     console.log("Welcome to JavaScript Learning!");
@@ -400,9 +400,9 @@ switch (grade) {
     default:
         console.log("Invalid Grade!");
 }
-Mini-Assignment D: Student Result & Grading Utility
+// Mini-Assignment D: Student Result & Grading Utility
 
-javascript
+// javascript
 
 
 // STUDENT RESULT & GRADING UTILITY
