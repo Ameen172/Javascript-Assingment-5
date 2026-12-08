@@ -71,7 +71,7 @@ if (userName.toLowerCase().includes(forbiddenWord)) {
 }
 console.log("Clean Name: " + userName);
 alert("Your Formatted Name: " + userName);
-Part 2: Numbers, Math & Randomness (Chapters 26–30)
+Part 2: Numbers, Math & Randomness (Chapters 26–30) 
 // TASK 26: Rounding Numbers
 let numbers = [4.6, 4.2, -2.5];
 
