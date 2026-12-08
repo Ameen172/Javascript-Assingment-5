@@ -6,9 +6,6 @@ for (let i = 0; i < firstNames.length; i++) {
         console.log(firstNames[i] + " " + lastNames[j]);
     }
 }
-
-
-
 // TASK 21: Changing Case
 
 
@@ -72,13 +69,9 @@ let forbiddenWord = "spam";
 if (userName.toLowerCase().includes(forbiddenWord)) {
     userName = userName.replace(/spam/gi, "***");
 }
-
 console.log("Clean Name: " + userName);
-
 alert("Your Formatted Name: " + userName);
 Part 2: Numbers, Math & Randomness (Chapters 26–30)
-
-javascript
 // TASK 26: Rounding Numbers
 let numbers = [4.6, 4.2, -2.5];
 
@@ -545,4 +538,3 @@ if (
         "Remark: " + remark
     );
 }
-Code run karne ka tareeqa
