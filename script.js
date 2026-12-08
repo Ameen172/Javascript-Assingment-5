@@ -49,3 +49,5 @@ switch (dayNumber) {
     default:
         console.log("Invalid day number");
 }
+
+console.log("Hello, World!");
